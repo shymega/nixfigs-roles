@@ -6,6 +6,7 @@
   inputs.nixpkgs.follows = "nixfigs-pkgs/nixpkgs";
   inputs.nixfigs-helpers = {
     url = "github:shymega/nixfigs-helpers";
+    inputs.nixfigs-pkgs.follows = "nixfigs-pkgs";
     inputs.nixpkgs.follows = "nixpkgs";
   };
 
